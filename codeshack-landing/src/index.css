@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@keyframes grow-bar {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+ @keyframes wave-text {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px); 
+  }
+} 
+@keyframes animate-gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+@keyframes fill-progress {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+.progress-bar-fill {
+  mask-image: repeating-linear-gradient(
+    to right,
+    #000 0,
+    #000 40px,     /* Longer segment */
+    transparent 40px,
+    transparent 42px
+  );
+  mask-size: 42px 100%; 
+  mask-repeat: repeat-x;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+}
